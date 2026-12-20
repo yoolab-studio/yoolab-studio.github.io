@@ -1,4 +1,4 @@
-/* YOOLAB STUDIO portfolio renderer (v2, Korean-first, image-led).
+/* YOOLAB STUDIO portfolio renderer (v2.1, Korean-first, copy-first cards: copy above image, footer below).
    All content comes from ./data/portfolio.json — edit that file to add or replace items.
    DOM is built with createElement + textContent only (no HTML injection). */
 
@@ -115,19 +115,7 @@
     var titleId = 'item-' + slug(section.id) + '-' + slug(item.id || item.title || 'item');
     card.setAttribute('aria-labelledby', titleId);
 
-    var imagePath = safeAsset(item.image);
-    if (imagePath) {
-      var is43 = item.aspect === '4/3';
-      var media = el('div', 'card-media' + (is43 ? ' is-4x3' : ''));
-      var img = el('img');
-      img.setAttribute('src', imagePath);
-      img.setAttribute('alt', item.alt || item.title || '');
-      img.setAttribute('width', '1600');
-      img.setAttribute('height', is43 ? '1200' : '1000');
-      media.appendChild(img);
-      card.appendChild(media);
-    }
-
+    // 1) Top copy: badge · title · description · price/meta (read first on mobile)
     var body = el('div', 'card-body');
 
     var top = el('div', 'card-top');
@@ -149,6 +137,23 @@
       body.appendChild(metaRow);
     }
 
+    card.appendChild(body);
+
+    // 2) Middle: full-width product image directly under the Korean title and copy
+    var imagePath = safeAsset(item.image);
+    if (imagePath) {
+      var is43 = item.aspect === '4/3';
+      var media = el('div', 'card-media' + (is43 ? ' is-4x3' : ''));
+      var img = el('img');
+      img.setAttribute('src', imagePath);
+      img.setAttribute('alt', item.alt || item.title || '');
+      img.setAttribute('width', '1600');
+      img.setAttribute('height', is43 ? '1200' : '1000');
+      media.appendChild(img);
+      card.appendChild(media);
+    }
+
+    // 3) Bottom: link · updated date
     var url = safeUrl(item.url);
     var showFoot = !!(url || item.updated || item.status === 'in-review');
     if (showFoot) {
@@ -170,10 +175,9 @@
         foot.appendChild(el('span', 'card-pending', '승인 후 링크 공개'));
       }
       if (item.updated) foot.appendChild(el('span', 'card-updated', item.updated + ' 업데이트'));
-      body.appendChild(foot);
+      card.appendChild(foot);
     }
 
-    card.appendChild(body);
     li.appendChild(card);
     return li;
   }

@@ -1,4 +1,4 @@
-/* YOOLAB STUDIO — Portfolio v2 (Korean-first, image-led · design direction A)
+/* YOOLAB STUDIO — Portfolio v2.1 (Korean-first, copy-first cards · design direction A)
    Deep charcoal #16181C · Champagne gold #CAAA6E · Ivory #F5F2EB
    Modern sans-serif only (wide-tracked uppercase wordmark). No external fonts or CDNs. */
 
@@ -333,7 +333,7 @@ a { color: var(--gold); }
   .section-lead { font-size: 15.5px; margin-bottom: 24px; }
 }
 
-/* ---------- Cards (image-led) ---------- */
+/* ---------- Cards (copy-first: copy above, image, footer below) ---------- */
 
 .grid {
   list-style: none;
@@ -373,7 +373,7 @@ a { color: var(--gold); }
   width: 100%;
   aspect-ratio: 16 / 10;
   background: var(--charcoal-3);
-  border-bottom: 1px solid var(--line);
+  border-top: 1px solid var(--line);
   overflow: hidden;
 }
 .card-media.is-4x3 { aspect-ratio: 4 / 3; }
@@ -385,6 +385,7 @@ a { color: var(--gold); }
   object-position: center;
 }
 
+/* Top copy block: grows to keep the image and footer aligned across a row */
 .card-body {
   display: flex;
   flex-direction: column;
@@ -394,6 +395,7 @@ a { color: var(--gold); }
 @media (min-width: 720px) {
   .card-body { padding: 20px 22px 18px; }
 }
+.card-body > :last-child { margin-bottom: 0; }
 
 .card-top {
   display: flex;
@@ -490,14 +492,16 @@ a { color: var(--gold); }
 }
 
 .card-foot {
-  margin-top: auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px 14px;
   border-top: 1px solid var(--line);
-  padding-top: 12px;
+  padding: 12px 18px 15px;
+}
+@media (min-width: 720px) {
+  .card-foot { padding: 13px 22px 18px; }
 }
 
 .card-link {
