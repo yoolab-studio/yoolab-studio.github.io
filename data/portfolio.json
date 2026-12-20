@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "name": "YooLab Studio",
+    "pageTitle": "YooLab Studio — Digital Templates, Automation & Free Tools",
+    "eyebrow": "Seoul · Independent Digital Studio",
+    "tagline": "Considered digital products for independent professionals.",
+    "description": "YooLab Studio designs printable planners and finance spreadsheets, quiet automation systems, editorial stock and free browser tools for freelancers — clean, useful and made to last.",
+    "email": "yoolab.studio@gmail.com",
+    "location": "Seoul",
+    "copyright": "© 2026 YooLab Studio",
+    "cta": {
+      "primary": "Explore the work",
+      "secondary": "Email the studio"
+    },
+    "updated": "2026-12-20",
+    "version": "1.0.0"
+  },
+  "sections": [
+    {
+      "id": "templates",
+      "index": "01",
+      "tabLabel": "Templates",
+      "tabLabelKo": "디지털 템플릿",
+      "title": "Digital Templates",
+      "titleKo": "디지털 템플릿",
+      "lead": "Printable planners and finance spreadsheets for freelance life — instant downloads, refined until every page earns its place.",
+      "items": [
+        {
+          "id": "freelancer-kit",
+          "title": "2027 Freelancer Kit — Bundle",
+          "tag": "Bundle",
+          "status": "live",
+          "statusLabel": "Live · Gumroad",
+          "price": "$16",
+          "meta": "Planner + Tracker · Save 20% vs. separate",
+          "description": "The complete 2027 kit: the 53-page Minimal Planner in A4, US Letter and A5, plus the Freelance Income, Expense & Tax Tracker (20-sheet spreadsheet and 2-page guide).",
+          "url": "https://yoolabstudio.gumroad.com/l/2027-freelancer-kit",
+          "linkLabel": "View the bundle on Gumroad",
+          "featured": true,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "minimal-planner",
+          "title": "2027 Minimal Planner & Budget Tracker",
+          "tag": "PDF Planner",
+          "status": "live",
+          "statusLabel": "Live · Gumroad",
+          "price": "$7.99",
+          "meta": "53 pages · A4 · US Letter · A5",
+          "description": "A quieter way to plan 2027: 53 printable pages for the year ahead, with a simple budget tracker — in three paper sizes.",
+          "url": "https://yoolabstudio.gumroad.com/l/2027-minimal-planner-53p",
+          "linkLabel": "View on Gumroad",
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "tax-tracker",
+          "title": "Freelance Income, Expense & Tax Tracker",
+          "tag": "Spreadsheet",
+          "status": "live",
+          "statusLabel": "Live · Gumroad",
+          "price": "$12",
+          "meta": "Excel + Google Sheets · 20 sheets · 2-page guide",
+          "description": "A self-employed finance workbook: track income and expenses, set aside quarterly tax and see what you really keep. Includes a 2-page quick-start guide.",
+          "url": "https://yoolabstudio.gumroad.com/l/freelance-income-expense-tax-tracker",
+          "linkLabel": "View on Gumroad",
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "get-paid-checklist",
+          "title": "Get-Paid Checklist for Freelancers",
+          "tag": "Free",
+          "status": "free",
+          "statusLabel": "Free PDF · $0",
+          "price": "$0",
+          "meta": "3-page PDF",
+          "description": "A short, practical checklist for invoicing and following up so freelancers get paid on time. Free download on Gumroad.",
+          "url": "https://yoolabstudio.gumroad.com/l/get-paid-checklist-for-freelancers",
+          "linkLabel": "Get the free checklist",
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "kmong-kr-tracker",
+          "title": "Korean Freelance Finance & Tax Spreadsheet",
+          "tag": "Spreadsheet",
+          "status": "in-review",
+          "statusLabel": "Coming soon · In review on Kmong",
+          "price": null,
+          "meta": "Kmong listing #925887 · 6 sheets",
+          "description": "A Korean-language freelancer finance and tax workbook. Currently in review on Kmong — the public link will be added here once approved.",
+          "url": null,
+          "linkLabel": null,
+          "featured": false,
+          "updated": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "index": "02",
+      "tabLabel": "Automation",
+      "tabLabelKo": "자동화 시스템",
+      "title": "Automation Systems",
+      "titleKo": "자동화 시스템",
+      "lead": "Business automation and custom prototypes — production checks, releases, reporting, and an insurance advisor CRM prototype. Quiet systems that do the repetitive work.",
+      "items": [
+        {
+          "id": "production-pipeline",
+          "title": "Digital Product Production Pipeline",
+          "tag": "Workflow",
+          "status": "internal",
+          "statusLabel": "Studio system",
+          "price": null,
+          "meta": "Build · Validation · Release packaging",
+          "description": "A repeatable path from first build to release: files are generated, checked against quality gates and packaged for the storefront, with every step logged.",
+          "url": null,
+          "linkLabel": null,
+          "featured": true,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "quality-gate",
+          "title": "Automated Quality Gate",
+          "tag": "QA",
+          "status": "internal",
+          "statusLabel": "Studio system",
+          "price": null,
+          "meta": "Formula checks · Boundary tests · Visual review",
+          "description": "Every spreadsheet and PDF passes the same gate before release: formula error scans, cached-value verification, boundary-case tests and rendered-page inspection, summarized as one pass/fail line.",
+          "url": null,
+          "linkLabel": null,
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "analytics-reporting",
+          "title": "Multi-Channel Analytics & Reporting",
+          "tag": "Reporting",
+          "status": "internal",
+          "statusLabel": "Studio system",
+          "price": null,
+          "meta": "Storefront · Search · Social · Daily digest",
+          "description": "Scheduled collection and cross-checking of storefront, search and social signals, rolled into a concise daily brief so decisions are made on fresh numbers.",
+          "url": null,
+          "linkLabel": null,
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "insurance-crm",
+          "title": "Insurance Advisor CRM Prototype",
+          "tag": "Prototype",
+          "status": "prototype",
+          "statusLabel": "Prototype",
+          "price": null,
+          "meta": "Excel · 6 sheets · Demo + blank edition",
+          "description": "An Excel CRM prototype for insurance advisors: a daily dashboard for birthdays, policy renewals and lapsing contracts, customer and household records, a coverage-gap map, a prospect pipeline and follow-up reminders — delivered with a blank edition and a 2-page guide for a live test.",
+          "url": null,
+          "linkLabel": null,
+          "featured": false,
+          "updated": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "index": "03",
+      "tabLabel": "Free Tools",
+      "tabLabelKo": "AI 무료 웹 도구",
+      "title": "Free Web Tools",
+      "titleKo": "AI 무료 웹 도구",
+      "lead": "Small free calculators for freelance finance — built in-house, run entirely in your browser. No sign-up, no upload; your numbers never leave the tab.",
+      "items": [
+        {
+          "id": "tools-hub",
+          "title": "YooLab Free Tools — Hub",
+          "tag": "Hub",
+          "status": "live",
+          "statusLabel": "Free · No sign-up",
+          "price": "Free",
+          "meta": "All four tools in one place",
+          "description": "The home of every YooLab browser tool: pick a calculator and open it straight away — nothing to install, nothing to sign up for.",
+          "url": "https://yoolab-studio.github.io/yoolab-tools/?utm_source=portfolio&utm_medium=qr&utm_campaign=portfolio_qr&utm_content=hub",
+          "linkLabel": "Open the tools hub",
+          "featured": true,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "get-paid",
+          "title": "Get Paid — Partial Payment & Invoice Reminder",
+          "tag": "Invoicing",
+          "status": "live",
+          "statusLabel": "Free tool · No sign-up",
+          "price": "Free",
+          "meta": "Balance due · Polite reminder email",
+          "description": "Enter an invoice total and what has been paid; see the balance still due and copy a polite follow-up email that fits the situation.",
+          "url": "https://yoolab-studio.github.io/yoolab-tools/get-paid/?utm_source=portfolio&utm_medium=qr&utm_campaign=portfolio_qr&utm_content=get_paid",
+          "linkLabel": "Open Get Paid",
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "late-fee",
+          "title": "Late Fee — Due Date & Late Fee Calculator",
+          "tag": "Invoicing",
+          "status": "live",
+          "statusLabel": "Free tool · No sign-up",
+          "price": "Free",
+          "meta": "Net 7/15/30/60 · Pro-rated late fee",
+          "description": "Add payment terms to an invoice date to see the due date, days overdue, the late fee and total due — with a ready-to-copy reminder.",
+          "url": "https://yoolab-studio.github.io/yoolab-tools/late-fee/?utm_source=portfolio&utm_medium=qr&utm_campaign=portfolio_qr&utm_content=late_fee",
+          "linkLabel": "Open Late Fee",
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "tax-calculator",
+          "title": "Tax Calculator — Freelance Tax & Take-Home Pay",
+          "tag": "Tax",
+          "status": "live",
+          "statusLabel": "Free tool · No sign-up",
+          "price": "Free",
+          "meta": "Net profit · Quarterly tax · Monthly set-aside",
+          "description": "Estimate your net profit, quarterly estimated tax, monthly tax set-aside and the take-home pay you really keep.",
+          "url": "https://yoolab-studio.github.io/yoolab-tools/tax-calculator/?utm_source=portfolio&utm_medium=qr&utm_campaign=portfolio_qr&utm_content=tax_calculator",
+          "linkLabel": "Open Tax Calculator",
+          "featured": false,
+          "updated": "2026-12-20"
+        },
+        {
+          "id": "hourly-rate",
+          "title": "Hourly Rate — Rate & Project Quote Calculator",
+          "tag": "Pricing",
+          "status": "live",
+          "statusLabel": "Free tool · No sign-up",
+          "price": "Free",
+          "meta": "Minimum rate · Fixed project quote",
+          "description": "Work out a minimum hourly rate that covers costs, tax and unpaid time, then turn it into a fixed project quote.",
+          "url": "https://yoolab-studio.github.io/yoolab-tools/hourly-rate/?utm_source=portfolio&utm_medium=qr&utm_campaign=portfolio_qr&utm_content=hourly_rate",
+          "linkLabel": "Open Hourly Rate",
+          "featured": false,
+          "updated": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "stock",
+      "index": "04",
+      "tabLabel": "Stock",
+      "tabLabelKo": "에디토리얼·스톡",
+      "title": "Editorial & Stock",
+      "titleKo": "에디토리얼·스톡",
+      "lead": "Editorial backgrounds and graphic resources from the studio, published as approved works on Adobe Stock.",
+      "items": [
+        {
+          "id": "adobe-stock-2277349038",
+          "title": "Red and Gold Lunar New Year Background",
+          "tag": "Graphic Resource",
+          "status": "approved",
+          "statusLabel": "Approved · Adobe Stock",
+          "price": null,
+          "meta": "Adobe Stock #2277349038 · 2400 × 2400 px JPG",
+          "description": "A red and gold Lunar New Year background with a cloud-pattern corner border — a festive backdrop with copy space for greeting cards, invitations and seasonal promotions.",
+          "url": "https://stock.adobe.com/images/red-and-gold-lunar-new-year-background-with-cloud-corner-border/2277349038",
+          "linkLabel": "View on Adobe Stock",
+          "featured": true,
+          "updated": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "index": "05",
+      "tabLabel": "About",
+      "tabLabelKo": "소개·문의",
+      "title": "About & Contact",
+      "titleKo": "소개 · 문의",
+      "lead": "YooLab Studio is an independent digital studio based in Seoul — designing planners, spreadsheets, free tools and stock artwork for people who work for themselves.",
+      "items": [
+        {
+          "id": "email",
+          "title": "Email the studio",
+          "tag": "Contact",
+          "status": "contact",
+          "statusLabel": "Email only",
+          "price": null,
+          "meta": "yoolab.studio@gmail.com",
+          "description": "Questions about a template, a custom automation project or licensing? Send a note and we will reply by email.",
+          "url": "mailto:yoolab.studio@gmail.com",
+          "linkLabel": "yoolab.studio@gmail.com",
+          "featured": true,
+          "updated": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}
