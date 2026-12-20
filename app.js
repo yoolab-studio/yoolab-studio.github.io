@@ -1,4 +1,4 @@
-/* YooLab Studio portfolio renderer (v2, Korean-first, image-led).
+/* YOOLAB STUDIO portfolio renderer (v2, Korean-first, image-led).
    All content comes from ./data/portfolio.json — edit that file to add or replace items.
    DOM is built with createElement + textContent only (no HTML injection). */
 

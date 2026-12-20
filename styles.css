@@ -1,6 +1,6 @@
-/* YooLab Studio — Portfolio v2 (Korean-first, image-led · design direction A)
+/* YOOLAB STUDIO — Portfolio v2 (Korean-first, image-led · design direction A)
    Deep charcoal #16181C · Champagne gold #CAAA6E · Ivory #F5F2EB
-   No external fonts or CDNs: Korean system font stack + system serif logo only. */
+   Modern sans-serif only (wide-tracked uppercase wordmark). No external fonts or CDNs. */
 
 :root {
   --charcoal: #16181C;
@@ -14,8 +14,7 @@
   --muted: #B7B1A4;
   --muted-dim: #9E988C;
   --line: rgba(245, 242, 235, 0.10);
-  --serif: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", "Nanum Myeongjo", "Noto Serif KR", serif;
-  --sans: 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --sans: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
   --radius: 16px;
   --wrap: min(100% - 40px, 1080px);
 }
@@ -109,11 +108,12 @@ a { color: var(--gold); }
 .brand-mark svg { display: block; }
 
 .brand-name {
-  font-family: var(--serif);
-  font-size: 21px;
-  font-weight: 600;
-  letter-spacing: 0.015em;
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
   line-height: 1.1;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
@@ -167,7 +167,7 @@ a { color: var(--gold); }
     gap: 16px;
     padding: 13px 0;
   }
-  .brand-name { font-size: 21px; }
+  .brand-name { font-size: 18px; }
   .tabs {
     margin: 0;
     padding: 0;
@@ -221,11 +221,11 @@ a { color: var(--gold); }
 
 .hero-title {
   margin: 0 0 14px;
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: clamp(32px, 8.2vw, 56px);
-  line-height: 1.16;
-  letter-spacing: -0.02em;
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: clamp(31px, 7.8vw, 54px);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
   color: var(--ivory);
   text-wrap: balance;
   overflow-wrap: break-word;
@@ -311,11 +311,11 @@ a { color: var(--gold); }
 
 .section-title {
   margin: 0 0 8px;
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: clamp(27px, 5.8vw, 38px);
-  line-height: 1.16;
-  letter-spacing: -0.015em;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: clamp(26px, 5.6vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: var(--ivory);
   overflow-wrap: break-word;
 }
@@ -447,11 +447,11 @@ a { color: var(--gold); }
 
 .card-title {
   margin: 0 0 8px;
-  font-family: var(--serif);
-  font-weight: 600;
-  font-size: clamp(20px, 3.2vw, 24px);
-  line-height: 1.28;
-  letter-spacing: -0.01em;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: clamp(19px, 3vw, 22px);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
   color: var(--ivory);
   overflow-wrap: break-word;
 }
@@ -481,10 +481,11 @@ a { color: var(--gold); }
 }
 
 .price {
-  font-family: var(--serif);
-  font-size: 22px;
-  font-weight: 600;
+  font-family: var(--sans);
+  font-size: 21px;
+  font-weight: 800;
   line-height: 1;
+  letter-spacing: -0.01em;
   color: var(--gold);
 }
 
@@ -568,11 +569,12 @@ a { color: var(--gold); }
 }
 
 .foot-name {
-  margin: 0 0 4px;
-  font-family: var(--serif);
-  font-size: 20px;
-  font-weight: 600;
-  letter-spacing: 0.015em;
+  margin: 0 0 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
   color: var(--ivory);
 }
 

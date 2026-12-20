@@ -1,4 +1,4 @@
-# YooLab Studio — Portfolio v2 (`yoolab-studio.github.io`)
+# YOOLAB STUDIO — Portfolio v2 (`yoolab-studio.github.io`)
 
 1. **내용은 `data/portfolio.json`만 수정하세요.** `meta`에 스튜디오 이름, 한 줄 제목, 소개 문장, 이메일(`yoolab.studio@gmail.com`, 이메일만 — 휴대폰 번호 금지)이 들어 있고, `sections[].items[]` 항목 하나가 카드 하나가 됩니다. HTML은 고칠 필요가 없습니다.
 2. **항목 필드**: `id`, `title`, `description`(1줄 핵심 카피), `tag`, `status`(+ 선택 `statusLabel`), `price`, `meta`, `url`(`null` = 아직 링크 없음, 예: 크몽 심사 중), `linkLabel`, `image`(`./assets/…` WebP), `alt`, 선택 `aspect`(`"4/3"`, 기본은 16:10), `featured`(샴페인 골드 강조), `updated`.
