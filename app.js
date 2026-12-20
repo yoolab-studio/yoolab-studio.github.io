@@ -1,4 +1,4 @@
-/* YooLab Studio portfolio renderer.
+/* YooLab Studio portfolio renderer (v2, Korean-first, image-led).
    All content comes from ./data/portfolio.json — edit that file to add or replace items.
    DOM is built with createElement + textContent only (no HTML injection). */
 
@@ -7,13 +7,13 @@
 
   var DATA_URL = './data/portfolio.json';
   var STATUS_FALLBACK = {
-    live: 'Live',
-    free: 'Free',
-    'in-review': 'In review',
-    prototype: 'Prototype',
-    approved: 'Approved',
-    internal: 'Studio system',
-    contact: 'Contact'
+    live: '판매 중',
+    free: '무료',
+    'in-review': '심사 중',
+    prototype: '프로토타입',
+    approved: '승인',
+    internal: '스튜디오 시스템',
+    contact: '이메일 문의'
   };
   var state = { active: 'all', sections: [] };
 
@@ -35,6 +35,14 @@
     return null;
   }
 
+  function safeAsset(value) {
+    if (typeof value !== 'string') return null;
+    var path = value.trim();
+    if (!/^\.\/assets\/[A-Za-z0-9._\-\/]+$/.test(path)) return null;
+    if (path.indexOf('..') !== -1) return null;
+    return path;
+  }
+
   function slug(value) {
     return String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   }
@@ -51,7 +59,7 @@
   function renderMeta(meta) {
     if (!meta) return;
     if (meta.pageTitle) document.title = meta.pageTitle;
-    ['name', 'eyebrow', 'tagline', 'description', 'copyright', 'updated'].forEach(function (key) {
+    ['name', 'eyebrow', 'tagline', 'description', 'copyright', 'updated', 'footNote'].forEach(function (key) {
       setMetaText(key, meta[key]);
     });
     if (meta.cta) {
@@ -76,27 +84,21 @@
     if (!tabs) return;
     tabs.replaceChildren();
 
-    function makeTab(id, label, labelKo, pressed) {
+    function makeTab(id, label, pressed) {
       var btn = el('button', 'tab');
       btn.type = 'button';
       btn.setAttribute('data-filter', id);
       btn.setAttribute('aria-pressed', pressed ? 'true' : 'false');
-      btn.appendChild(el('span', 'tab-en', label));
-      if (labelKo) {
-        btn.appendChild(document.createTextNode(' '));
-        var ko = el('span', 'tab-ko', labelKo);
-        ko.setAttribute('lang', 'ko');
-        btn.appendChild(ko);
-      }
+      btn.appendChild(el('span', 'tab-label', label));
       return btn;
     }
 
-    var all = makeTab('all', 'All', '전체', true);
+    var all = makeTab('all', '전체', true);
     all.addEventListener('click', function () { setFilter('all', false); });
     tabs.appendChild(all);
 
     sections.forEach(function (section) {
-      var btn = makeTab(section.id, section.tabLabel || section.title || section.id, section.tabLabelKo || '', false);
+      var btn = makeTab(section.id, section.tabLabel || section.title || section.id, false);
       btn.setAttribute('aria-controls', section.id);
       btn.addEventListener('click', function () { setFilter(section.id, false); });
       tabs.appendChild(btn);
@@ -113,23 +115,38 @@
     var titleId = 'item-' + slug(section.id) + '-' + slug(item.id || item.title || 'item');
     card.setAttribute('aria-labelledby', titleId);
 
+    var imagePath = safeAsset(item.image);
+    if (imagePath) {
+      var is43 = item.aspect === '4/3';
+      var media = el('div', 'card-media' + (is43 ? ' is-4x3' : ''));
+      var img = el('img');
+      img.setAttribute('src', imagePath);
+      img.setAttribute('alt', item.alt || item.title || '');
+      img.setAttribute('width', '1600');
+      img.setAttribute('height', is43 ? '1200' : '1000');
+      media.appendChild(img);
+      card.appendChild(media);
+    }
+
+    var body = el('div', 'card-body');
+
     var top = el('div', 'card-top');
     if (item.tag) top.appendChild(el('span', 'chip', item.tag));
     var statusText = item.statusLabel || STATUS_FALLBACK[item.status] || item.status;
     if (statusText) top.appendChild(el('span', 'status' + (statusClass ? ' status-' + statusClass : ''), statusText));
-    card.appendChild(top);
+    body.appendChild(top);
 
     var title = el('h3', 'card-title', item.title || '');
     title.id = titleId;
-    card.appendChild(title);
+    body.appendChild(title);
 
-    if (item.description) card.appendChild(el('p', 'card-desc', item.description));
+    if (item.description) body.appendChild(el('p', 'card-desc', item.description));
 
     if (item.price || item.meta) {
       var metaRow = el('p', 'card-meta');
       if (item.price) metaRow.appendChild(el('span', 'price', item.price));
       if (item.meta) metaRow.appendChild(el('span', 'meta-text', item.meta));
-      card.appendChild(metaRow);
+      body.appendChild(metaRow);
     }
 
     var url = safeUrl(item.url);
@@ -140,7 +157,7 @@
         var isHttp = /^https?:\/\//i.test(url);
         var link = el('a', 'card-link');
         link.setAttribute('href', url);
-        link.appendChild(el('span', 'link-text', item.linkLabel || 'Open'));
+        link.appendChild(el('span', 'link-text', item.linkLabel || '열어 보기'));
         var arrow = el('span', 'arrow', isHttp ? '\u2197' : '\u2192');
         arrow.setAttribute('aria-hidden', 'true');
         link.appendChild(arrow);
@@ -150,12 +167,13 @@
         }
         foot.appendChild(link);
       } else if (item.status === 'in-review') {
-        foot.appendChild(el('span', 'card-pending', 'Link coming soon'));
+        foot.appendChild(el('span', 'card-pending', '승인 후 링크 공개'));
       }
-      if (item.updated) foot.appendChild(el('span', 'card-updated', 'Updated ' + item.updated));
-      card.appendChild(foot);
+      if (item.updated) foot.appendChild(el('span', 'card-updated', item.updated + ' 업데이트'));
+      body.appendChild(foot);
     }
 
+    card.appendChild(body);
     li.appendChild(card);
     return li;
   }
@@ -176,12 +194,6 @@
 
       var h2 = el('h2', 'section-title', section.title || '');
       h2.id = section.id + '-title';
-      if (section.titleKo) {
-        h2.appendChild(document.createTextNode(' '));
-        var ko = el('span', 'section-ko', section.titleKo);
-        ko.setAttribute('lang', 'ko');
-        h2.appendChild(ko);
-      }
       head.appendChild(h2);
       if (section.lead) head.appendChild(el('p', 'section-lead', section.lead));
       sec.appendChild(head);
@@ -263,7 +275,7 @@
       })
       .catch(function (error) {
         if (status) {
-          status.textContent = 'The portfolio could not be loaded right now. Please refresh the page.';
+          status.textContent = '포트폴리오를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.';
           status.setAttribute('data-error', 'true');
         }
         if (window.console && console.error) console.error('Portfolio load failed:', error);
