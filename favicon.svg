@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="YOOLAB STUDIO">
-  <title>YOOLAB STUDIO</title>
-  <rect width="64" height="64" rx="14" fill="#16181C"/>
-  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#CAAA6E" stroke-width="1.6"/>
-  <path d="M16 19l8.5 17L33 19" fill="none" stroke="#CAAA6E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M24.5 36v10" fill="none" stroke="#CAAA6E" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M39.5 19v27H51" fill="none" stroke="#CAAA6E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 512 512" role="img">
+  <title>YooLab Studio — Concept B favicon 32</title>
+  <rect x="0" y="0" width="512" height="512" rx="56" fill="#2F4238"/>
+  <path d="M81.9 80.0 L194.0 220.1 L194.0 440.0 L256.0 382.0 L318.0 440.0 L318.0 220.1 L430.1 80.0 L337.9 80.0 L256.0 182.4 L174.1 80.0 Z" fill="#FAF8F5"/>
 </svg>
